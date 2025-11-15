@@ -1,0 +1,26 @@
+.user-list {
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid black;
+    margin: 0px;
+    padding: 10px;
+    list-style: none;
+}
+
+.user-list-head {
+    font-weight: bold;
+    display: flex;
+    justify-content: space-around;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 0px;
+    font-size: 20px;
+    list-style: none;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    width: 400px;
+    justify-content: space-around;
+}
